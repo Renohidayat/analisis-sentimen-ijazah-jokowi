@@ -1,4 +1,4 @@
-# 📊 Analisis Sentimen Komentar YouTube — Isu Ijazah Joko Widodo
+# Analisis Sentimen Komentar YouTube — Isu Ijazah Joko Widodo
 
 > **Skripsi:** Penilaian Sentimen Publik pada Kolom Komentar YouTube Terkait Isu Ijazah Joko Widodo Menggunakan Support Vector Machine Berbasis Grid Search
 
@@ -10,11 +10,11 @@
 
 ---
 
-## 📌 Deskripsi Penelitian
+## Deskripsi Penelitian
 
 Penelitian ini bertujuan untuk melakukan **penilaian sentimen opini publik** pada kolom komentar YouTube terkait isu kontroversi keaslian ijazah Presiden Joko Widodo menggunakan algoritma **Support Vector Machine (SVM)** yang dioptimasi secara sistematis dengan teknik **GridSearchCV**. Isu tersebut dipilih sebagai studi kasus karena merepresentasikan fenomena polarisasi opini publik yang cukup kuat di ruang digital serta memiliki karakteristik data teks yang dinamis, tidak terstruktur, dan kaya variasi bahasa informal — sehingga relevan untuk pengujian model klasifikasi teks berbahasa Indonesia.
 
-> ⚠️ **Disclaimer:** Penelitian ini bersifat **murni komputasional** dan tidak dimaksudkan untuk membuktikan atau menyangkal keabsahan ijazah secara hukum maupun faktual, serta tidak berpihak pada kepentingan politik manapun. Isu ini dipilih semata-mata sebagai studi kasus dengan karakteristik data yang representatif untuk pengujian model.
+> **Disclaimer:** Penelitian ini bersifat **murni komputasional** dan tidak dimaksudkan untuk membuktikan atau menyangkal keabsahan ijazah secara hukum maupun faktual, serta tidak berpihak pada kepentingan politik manapun. Isu ini dipilih semata-mata sebagai studi kasus dengan karakteristik data yang representatif untuk pengujian model.
 
 ### Rumusan Masalah
 
@@ -24,7 +24,7 @@ Penelitian ini bertujuan untuk melakukan **penilaian sentimen opini publik** pad
 
 ---
 
-## 🔬 Metodologi Penelitian
+##  Metodologi Penelitian
 
 ### Alur Penelitian
 
@@ -87,7 +87,7 @@ Data Mentah (2.783 komentar dari 11 video YouTube)
 
 ---
 
-## 📊 Dataset
+##  Dataset
 
 ### Statistik Data
 
