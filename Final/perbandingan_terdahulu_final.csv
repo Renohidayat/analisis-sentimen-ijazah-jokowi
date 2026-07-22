@@ -1,0 +1,6 @@
+﻿peneliti,tahun,metode,akurasi,f1
+M. Reno Hidayat,2025,SVM-RBF (Baseline),75.24,73.46
+Rahmadhani et al.,2025,SVM + TF-IDF (Komentar YouTube DPR RI),81.6,80.9
+Putro & Hendrawan,2025,SVM + TF-IDF (Kasus Bjorka),83.0,82.0
+Santoso et al.,2024,SVM (Pelantikan Artis DPR RI),85.0,84.0
+Saputra & Isnain,2024,CNN (Komentar YouTube Mata Najwa),91.0,90.0
